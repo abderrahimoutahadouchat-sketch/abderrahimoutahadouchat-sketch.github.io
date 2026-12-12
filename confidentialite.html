@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VVVici — Règles de confidentialité</title>
+<style>
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#faf7f4;color:#222;line-height:1.6}
+  main{max-width:720px;margin:0 auto;padding:48px 24px}
+  h1{font-size:2rem;margin:0 0 .4em;color:#DE6F53}
+  h2{font-size:1.15rem;margin-top:1.8em}
+  a{color:#c0532f}
+  code{background:#eee;padding:0 .3em;border-radius:4px}
+</style>
+</head>
+<body>
+<main>
+  <h1>Règles de confidentialité</h1>
+  <p><em>Dernière mise à jour : 12 décembre 2026</em></p>
+
+  <h2>1. Principe</h2>
+  <p>VVVici est une application de bureau. Toutes vos données sont enregistrées localement sur votre ordinateur. L'application n'a pas de serveur : le développeur ne reçoit, ne stocke et ne consulte aucune de vos données.</p>
+
+  <h2>2. Synchronisation Google Drive (facultative)</h2>
+  <p>La synchronisation n'est activée que si vous cliquez sur « Se connecter avec Google ». Dans ce cas :</p>
+  <ul>
+    <li>VVVici demande uniquement l'autorisation <code>https://www.googleapis.com/auth/drive.appdata</code>. Elle permet de lire et d'écrire un seul fichier de synchronisation dans le dossier caché réservé à l'application, dans <strong>votre propre</strong> Google Drive. VVVici n'a pas accès à vos autres fichiers Drive.</li>
+    <li>Ce fichier contient une copie de vos données VVVici (par exemple tâches, rappels, notes, habitudes, objectifs, séances de sport, repas, sommeil, prières, finances). Les livres, pièces jointes, paramètres et historiques de l'assistant ne sont pas synchronisés.</li>
+    <li>VVVici lit l'adresse e-mail de votre compte Google uniquement pour l'afficher dans les paramètres de l'application.</li>
+    <li>Les échanges ont lieu directement entre votre ordinateur et les serveurs de Google, sans intermédiaire.</li>
+    <li>Le jeton d'accès est conservé dans le gestionnaire d'identifiants sécurisé de Windows, sur votre ordinateur.</li>
+  </ul>
+
+  <h2>3. Partage</h2>
+  <p>Aucune donnée n'est vendue, partagée avec des tiers, utilisée à des fins publicitaires ou transférée ailleurs que dans votre propre Google Drive.</p>
+
+  <h2>4. Respect des règles de Google</h2>
+  <p>L'utilisation et le transfert, par VVVici, des informations reçues des API Google respectent les <a href="https://developers.google.com/terms/api-services-user-data-policy">règles relatives aux données utilisateur des services d'API Google</a>, y compris les exigences d'utilisation limitée (Limited Use).</p>
+
+  <h2>5. Supprimer l'accès et vos données</h2>
+  <ul>
+    <li>Dans VVVici : Paramètres → Synchronisation → « Se déconnecter ». L'accès est révoqué et le jeton est supprimé de votre ordinateur.</li>
+    <li>Depuis votre compte Google : <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, puis retirer l'accès de VVVici.</li>
+    <li>Le fichier de synchronisation peut être supprimé depuis Google Drive : Paramètres → Gérer les applications → VVVici → « Supprimer les données d'application masquées ».</li>
+    <li>Les données locales restent sur votre ordinateur tant que vous ne les supprimez pas.</li>
+  </ul>
+
+  <h2>6. Contact</h2>
+  <p><a href="mailto:ab.outahadouchat@gmail.com">ab.outahadouchat@gmail.com</a></p>
+
+  <p><a href="index.html">← Retour à l'accueil</a></p>
+</main>
+</body>
+</html>
